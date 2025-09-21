@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule - Celery Fitness Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="main-header">
+        <div class="container">
+            <h1 class="logo">Celery</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="schedule.html" class="active">Schedule</a></li>
+                    <li><a href="trainers.html">Trainers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="page-header" class="section">
+        <div class="container">
+            <h2 class="section-title">Class Schedule</h2>
+            <p>Plan your workouts with our convenient schedule</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="schedule-filters">
+                <button class="btn filter-btn active" data-filter="all">All Classes</button>
+                <button class="btn filter-btn" data-filter="yoga">Yoga</button>
+                <button class="btn filter-btn" data-filter="pilates">Pilates</button>
+                <button class="btn filter-btn" data-filter="strength">Strength</button>
+                <button class="btn filter-btn" data-filter="cardio">Cardio</button>
+            </div>
+
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Monday</th>
+                        <th>Tuesday</th>
+                        <th>Wednesday</th>
+                        <th>Thursday</th>
+                        <th>Friday</th>
+                        <th>Saturday</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="schedule-item" data-category="yoga">
+                        <td>07:00-08:00</td>
+                        <td>Hatha Yoga <span>Anna</span></td>
+                        <td></td>
+                        <td>Hatha Yoga <span>Anna</span></td>
+                        <td></td>
+                        <td>Hatha Yoga <span>Anna</span></td>
+                        <td>Morning Yoga <span>Mark</span></td>
+                    </tr>
+                    <tr class="schedule-item" data-category="cardio">
+                        <td>09:00-10:00</td>
+                        <td>HIIT <span>Mark</span></td>
+                        <td>Functional Training <span>Mark</span></td>
+                        <td>HIIT <span>Mark</span></td>
+                        <td>Functional Training <span>Mark</span></td>
+                        <td>HIIT <span>Mark</span></td>
+                        <td></td>
+                    </tr>
+                    <tr class="schedule-item" data-category="pilates">
+                        <td>11:00-12:00</td>
+                        <td>Mat Pilates <span>Sarah</span></td>
+                        <td></td>
+                        <td>Mat Pilates <span>Sarah</span></td>
+                        <td></td>
+                        <td>Mat Pilates <span>Sarah</span></td>
+                        <td>Pilates Stretch <span>Sarah</span></td>
+                    </tr>
+                    <tr class="schedule-item" data-category="strength">
+                        <td>17:00-18:00</td>
+                        <td>Strength Training <span>Mike</span></td>
+                        <td>Core Strength <span>Mike</span></td>
+                        <td>Strength Training <span>Mike</span></td>
+                        <td>Core Strength <span>Mike</span></td>
+                        <td>Strength Training <span>Mike</span></td>
+                        <td></td>
+                    </tr>
+                    <tr class="schedule-item" data-category="yoga">
+                        <td>18:30-19:30</td>
+                        <td>Vinyasa Flow <span>Anna</span></td>
+                        <td>Yin Yoga <span>Anna</span></td>
+                        <td>Vinyasa Flow <span>Anna</span></td>
+                        <td>Yin Yoga <span>Anna</span></td>
+                        <td>Vinyasa Flow <span>Anna</span></td>
+                        <td></td>
+                    </tr>
+                    <tr class="schedule-item" data-category="cardio">
+                        <td>19:45-20:45</td>
+                        <td>Cardio Blast <span>Mark</span></td>
+                        <td></td>
+                        <td>Cardio Blast <span>Mark</span></td>
+                        <td></td>
+                        <td>Cardio Blast <span>Mark</span></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">How to Book</h2>
+            <div class="booking-info">
+                <div class="booking-step">
+                    <h3>1. Create an Account</h3>
+                    <p>Register on our website or mobile app to access our booking system.</p>
+                </div>
+                <div class="booking-step">
+                    <h3>2. Choose a Class</h3>
+                    <p>Browse our schedule and select the class that fits your schedule.</p>
+                </div>
+                <div class="booking-step">
+                    <h3>3. Book Your Spot</h3>
+                    <p>Reserve your place in the class. You'll receive a confirmation email.</p>
+                </div>
+                <div class="booking-step">
+                    <h3>4. Enjoy Your Workout</h3>
+                    <p>Arrive 10 minutes early and get ready to transform your body!</p>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="contact.html" class="btn">Book a Class Now</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="main-footer">
+        <div class="container">
+            <p>&copy; 2023 Celery Fitness Studio. All rights reserved.</p>
+            <p>Made by: Tagishev Aldiyar, Sergazina Amina</p>
+        </div>
+    </footer>
+</body>
+</html>
